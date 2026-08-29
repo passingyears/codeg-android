@@ -1,0 +1,4 @@
+{
+  "name": "Codeg Android",
+  "install": "bash .cursor/install.sh"
+}
